@@ -1,0 +1,12 @@
+[project]
+name = "buffy-coin"
+authors = ["Emmanuel"]
+telemetry = false
+
+[contracts.sip-010-trait]
+path = "contracts/sip-010-trait.clar"
+depends_on = []
+
+[contracts.buffy-coin]
+path = "contracts/buffy-coin.clar"
+depends_on = ["sip-010-trait"]
